@@ -1,0 +1,6 @@
+[Unit]
+Description=Reset smol idle clock for openbot-alwayson machine
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/smol-keepalive-openbot.sh

@@ -1,0 +1,3 @@
+prefix=/home/samonide/.local
+ignore-scripts=false
+registry=https://registry.npmmirror.com

@@ -1,0 +1,701 @@
+{
+    "ai": {
+        "enableOllama": false
+    },
+    "appearance": {
+        "anim": {
+            "durations": {
+                "scale": 1
+            }
+        },
+        "font": {
+            "clock": "Rubik",
+            "headline": {
+                "family": "GoogleSansFlex",
+                "small": {
+                    "italic": false,
+                    "size": 20,
+                    "vaxes": {
+                        "ROND": 25
+                    },
+                    "weight": 500
+                }
+            },
+            "scale": 0.99
+        },
+        "islands": false,
+        "padding": {
+            "scale": 0.9752524771341463
+        },
+        "pitchBlack": false,
+        "rounding": {
+            "scale": 0.9871446265243904
+        },
+        "spacing": {
+            "scale": 0.9528458460365853
+        },
+        "transparency": {
+            "base": 0.651098006089559,
+            "enabled": true,
+            "layers": 0.5031578083989501
+        }
+    },
+    "background": {
+        "desktopClock": {
+            "background": {
+                "blur": true,
+                "enabled": false,
+                "opacity": 0.7
+            },
+            "enabled": true,
+            "invertColors": false,
+            "position": "bottom-right",
+            "scale": 0.85,
+            "shadow": {
+                "blur": 0.5980243782722513,
+                "enabled": true,
+                "opacity": 0.6968770451570679
+            }
+        },
+        "desktopLyrics": {
+            "enabled": true
+        },
+        "enabled": true,
+        "videoWallpaperPaused": true,
+        "visualiser": {
+            "autoHide": true,
+            "blur": true,
+            "enabled": false,
+            "rounding": 1,
+            "spacing": 0.948170731707317
+        },
+        "wallpaperEnabled": true,
+        "wallpaperRecolor": false,
+        "wallpaperRecolorStrength": 0.40205667650918636
+    },
+    "bar": {
+        "activeWindow": {
+            "compact": false,
+            "inverted": false,
+            "showOnHover": true
+        },
+        "clock": {
+            "background": false,
+            "showDate": true,
+            "showIcon": false
+        },
+        "dock": {
+            "recolourIcons": true
+        },
+        "dragThreshold": 15,
+        "entries": [
+            {
+                "enabled": true,
+                "id": "logo"
+            },
+            {
+                "enabled": true,
+                "id": "workspaces"
+            },
+            {
+                "enabled": true,
+                "id": "spacer"
+            },
+            {
+                "enabled": false,
+                "id": "activeWindow"
+            },
+            {
+                "enabled": false,
+                "id": "dock"
+            },
+            {
+                "enabled": true,
+                "id": "tray"
+            },
+            {
+                "enabled": true,
+                "id": "clock"
+            },
+            {
+                "enabled": true,
+                "id": "statusIcons"
+            },
+            {
+                "enabled": true,
+                "id": "power"
+            }
+        ],
+        "excludedScreens": [
+        ],
+        "github": {
+            "background": false
+        },
+        "persistent": false,
+        "popouts": {
+            "activeWindow": false,
+            "statusIcons": true,
+            "tray": true
+        },
+        "position": "left",
+        "scrollActions": {
+            "brightness": false,
+            "volume": false,
+            "workspaces": true
+        },
+        "showOnHover": false,
+        "spotify": {
+            "background": false,
+            "horizontalVolume": false,
+            "showVisualiser": false
+        },
+        "statusIcons": [
+            {
+                "enabled": false,
+                "id": "lockStatus"
+            },
+            {
+                "enabled": true,
+                "id": "audio"
+            },
+            {
+                "enabled": true,
+                "id": "microphone"
+            },
+            {
+                "enabled": false,
+                "id": "kbLayout"
+            },
+            {
+                "enabled": false,
+                "id": "network"
+            },
+            {
+                "enabled": true,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": false,
+                "id": "battery"
+            }
+        ],
+        "tray": {
+            "background": false,
+            "compact": true,
+            "hiddenIcons": [
+            ],
+            "iconSubs": [
+            ],
+            "recolour": true
+        },
+        "workspaces": {
+            "activeIndicator": true,
+            "activeLabel": "󰮯",
+            "activeTrail": false,
+            "capitalisation": "Preserve",
+            "label": "  ",
+            "maxWindowIcons": 0,
+            "occupiedBg": true,
+            "occupiedLabel": "󰮯",
+            "showWindows": true,
+            "showWindowsOnSpecialWorkspaces": true,
+            "shown": 3,
+            "specialWorkspaceIcons": [
+            ],
+            "windowIcons": [
+                {
+                    "flags": "",
+                    "icon": "sports_esports",
+                    "name": "",
+                    "regex": "steam(_app_(default|[0-9]+))?"
+                }
+            ]
+        }
+    },
+    "border": {
+        "rounding": 8,
+        "thickness": 2
+    },
+    "dashboard": {
+        "dragThreshold": 50,
+        "enabled": true,
+        "mediaUpdateInterval": 500,
+        "performance": {
+            "showBattery": true,
+            "showCpu": true,
+            "showGpu": false,
+            "showMemory": true,
+            "showNetwork": true,
+            "showStorage": false
+        },
+        "resourceUpdateInterval": 1000,
+        "showOnHover": false
+    },
+    "general": {
+        "apps": {
+            "audio": [
+                "pavucontrol"
+            ],
+            "explorer": [
+                "thunar"
+            ],
+            "playback": [
+                "mpv"
+            ],
+            "terminal": [
+                "foot"
+            ]
+        },
+        "battery": {
+            "criticalLevel": 3,
+            "warnLevels": [
+                {
+                    "critical": false,
+                    "icon": "battery_android_frame_2",
+                    "level": 20,
+                    "message": "You might want to plug in a charger",
+                    "title": "Low battery"
+                },
+                {
+                    "critical": false,
+                    "icon": "battery_android_frame_1",
+                    "level": 10,
+                    "message": "You should probably plug in a charger <b>now</b>",
+                    "title": "Did you see the previous message?"
+                },
+                {
+                    "critical": true,
+                    "icon": "battery_android_alert",
+                    "level": 5,
+                    "message": "PLUG THE CHARGER RIGHT NOW!!",
+                    "title": "Critical battery level"
+                }
+            ]
+        },
+        "idle": {
+            "inhibitWhenAudio": true,
+            "lockBeforeSleep": true,
+            "timeouts": [
+                {
+                    "enabled": true,
+                    "idleAction": "lock",
+                    "inhibitWhenAudio": false,
+                    "inhibitWhenCharging": false,
+                    "respectInhibitors": true,
+                    "timeout": 180
+                },
+                {
+                    "enabled": true,
+                    "idleAction": "dpms off",
+                    "inhibitWhenAudio": false,
+                    "inhibitWhenCharging": false,
+                    "respectInhibitors": true,
+                    "returnAction": "dpms on",
+                    "timeout": 300
+                },
+                {
+                    "enabled": true,
+                    "idleAction": [
+                        "/home/samonide/.local/bin/caelestia-suspend"
+                    ],
+                    "inhibitWhenAudio": false,
+                    "inhibitWhenCharging": false,
+                    "respectInhibitors": true,
+                    "timeout": 600
+                }
+            ]
+        },
+        "logo": ""
+    },
+    "launcher": {
+        "actionPrefix": ".",
+        "actions": [
+            {
+                "command": [
+                    "autocomplete",
+                    "calc"
+                ],
+                "dangerous": true,
+                "description": "Do simple math equations (powered by Qalc)",
+                "enabled": true,
+                "icon": "calculate",
+                "name": "Calculator"
+            },
+            {
+                "command": [
+                    "autocomplete",
+                    "scheme"
+                ],
+                "dangerous": false,
+                "description": "Change the current colour scheme",
+                "enabled": true,
+                "icon": "palette",
+                "name": "Scheme"
+            },
+            {
+                "command": [
+                    "autocomplete",
+                    "wallpaper"
+                ],
+                "dangerous": false,
+                "description": "Change the current wallpaper",
+                "enabled": true,
+                "icon": "image",
+                "name": "Wallpaper"
+            },
+            {
+                "command": [
+                    "autocomplete",
+                    "variant"
+                ],
+                "dangerous": false,
+                "description": "Change the current scheme variant",
+                "enabled": true,
+                "icon": "colors",
+                "name": "Variant"
+            },
+            {
+                "command": [
+                    "autocomplete",
+                    "transparency"
+                ],
+                "dangerous": false,
+                "description": "Change shell transparency",
+                "enabled": false,
+                "icon": "opacity",
+                "name": "Transparency"
+            },
+            {
+                "command": [
+                    "caelestia",
+                    "wallpaper",
+                    "-r"
+                ],
+                "dangerous": false,
+                "description": "Switch to a random wallpaper",
+                "enabled": true,
+                "icon": "casino",
+                "name": "Random"
+            },
+            {
+                "command": [
+                    "setMode",
+                    "light"
+                ],
+                "dangerous": false,
+                "description": "Change the scheme to light mode",
+                "enabled": true,
+                "icon": "light_mode",
+                "name": "Light"
+            },
+            {
+                "command": [
+                    "setMode",
+                    "dark"
+                ],
+                "dangerous": false,
+                "description": "Change the scheme to dark mode",
+                "enabled": true,
+                "icon": "dark_mode",
+                "name": "Dark"
+            },
+            {
+                "command": [
+                    "systemctl",
+                    "poweroff"
+                ],
+                "dangerous": true,
+                "description": "Shutdown the system",
+                "enabled": true,
+                "icon": "power_settings_new",
+                "name": "Shutdown"
+            },
+            {
+                "command": [
+                    "systemctl",
+                    "reboot"
+                ],
+                "dangerous": true,
+                "description": "Reboot the system",
+                "enabled": true,
+                "icon": "cached",
+                "name": "Reboot"
+            },
+            {
+                "command": [
+                    "loginctl",
+                    "terminate-user",
+                    ""
+                ],
+                "dangerous": true,
+                "description": "Log out of the current session",
+                "enabled": true,
+                "icon": "exit_to_app",
+                "name": "Logout"
+            },
+            {
+                "command": [
+                    "loginctl",
+                    "lock-session"
+                ],
+                "dangerous": false,
+                "description": "Lock the current session",
+                "enabled": true,
+                "icon": "lock",
+                "name": "Lock"
+            },
+            {
+                "command": [
+                    "systemctl",
+                    "suspend-then-hibernate"
+                ],
+                "dangerous": false,
+                "description": "Suspend then hibernate",
+                "enabled": true,
+                "icon": "bedtime",
+                "name": "Sleep"
+            },
+            {
+                "command": [
+                    "caelestia",
+                    "shell",
+                    "controlCenter",
+                    "open"
+                ],
+                "dangerous": false,
+                "description": "Configure the shell",
+                "enabled": true,
+                "icon": "settings",
+                "name": "Settings"
+            }
+        ],
+        "dragThreshold": 50,
+        "enableDangerousActions": true,
+        "enabled": true,
+        "favouriteApps": [
+            "spotify",
+            "helium",
+            "openghost",
+            "zen",
+            "openbot"
+        ],
+        "favouriteClips": [
+            "2269",
+            "2268",
+            "5372"
+        ],
+        "hiddenApps": [
+            "cachyos-hello",
+            "org.cachyos.KernelManager",
+            "cachyos-pi",
+            "cmake-gui",
+            "com.brave.Browser.beta",
+            "foot-server",
+            "bssh",
+            "bvnc",
+            "avahi-discover",
+            "btrfs-assistant",
+            "thunar-bulk-rename",
+            "footclient",
+            "micro",
+            "org.gnome.Meld",
+            "octopi",
+            "octopi-cachecleaner",
+            "octopi-notifier",
+            "octopi-repoeditor",
+            "assistant",
+            "qdbusviewer",
+            "qv4l2",
+            "linguist",
+            "qvidcap",
+            "designer",
+            "qt5ct",
+            "qt6ct",
+            "org.cachyos.scx-manager",
+            "thunar-settings",
+            "uuctl",
+            "fcitx5-configtool",
+            "com.brave.Browser.nightly",
+            "org.fcitx.fcitx5-migrator",
+            "kbd-layout-viewer5",
+            "xfce4-about",
+            "ventoy"
+        ],
+        "maxShown": 7,
+        "maxWallpapers": 9,
+        "showOnHover": false,
+        "specialPrefix": "@",
+        "useFuzzy": {
+            "actions": false,
+            "apps": false,
+            "schemes": true,
+            "variants": true,
+            "wallpapers": true
+        },
+        "vimKeybinds": true
+    },
+    "lock": {
+        "enableFprint": true,
+        "hideNotifs": true,
+        "maxFprintTries": 3,
+        "profilePicShape": 8,
+        "recolourLogo": true
+    },
+    "notifs": {
+        "actionOnClick": false,
+        "clearThreshold": 0.3,
+        "defaultExpireTimeout": 3000,
+        "expandThreshold": 20,
+        "expire": true,
+        "fullscreen": "On",
+        "groupPreviewNum": 3,
+        "openExpanded": false
+    },
+    "osd": {
+        "enableBrightness": true,
+        "enableMicrophone": false,
+        "enabled": true,
+        "hideDelay": 2000
+    },
+    "paths": {
+        "lockNoNotifsPic": "root:/assets/dino.png",
+        "lyricsDir": "/home/samonide/Music/lyrics/",
+        "mediaGif": "root:/assets/bongocat.gif",
+        "noNotifsPic": "root:/assets/dino.png",
+        "sessionGif": "root:/assets/kurukuru.gif"
+    },
+    "services": {
+        "arpcCaelestiaInfo": false,
+        "arpcEnabled": true,
+        "arpcSteamAutoDetect": true,
+        "arpcTargetWindows": [
+        ],
+        "audioIncrement": 0.1,
+        "bluetoothAutoReconnectDevices": [
+            "84:AC:60:67:FC:D8"
+        ],
+        "brightnessIncrement": 0.1,
+        "defaultPlayer": "Spotify",
+        "gpuType": "None",
+        "lyricsBackend": "NetEase",
+        "maxVolume": 1,
+        "playerAliases": [
+            {
+                "from": "com.github.th_ch.youtube_music",
+                "to": "YT Music"
+            }
+        ],
+        "visualiserBars": 45,
+        "weatherLocation": "Chattogram"
+    },
+    "session": {
+        "commands": {
+            "hibernate": [
+                "systemctl",
+                "hibernate"
+            ],
+            "logout": [
+                "loginctl",
+                "terminate-user",
+                ""
+            ],
+            "reboot": [
+                "systemctl",
+                "reboot"
+            ],
+            "shutdown": [
+                "systemctl",
+                "poweroff"
+            ]
+        },
+        "dragThreshold": 30,
+        "enabled": true,
+        "icons": {
+            "hibernate": "downloading",
+            "logout": "logout",
+            "reboot": "cached",
+            "shutdown": "power_settings_new"
+        },
+        "vimKeybinds": false
+    },
+    "shimeji": {
+        "enabled": false
+    },
+    "sidebar": {
+        "dragThreshold": 80,
+        "enabled": true
+    },
+    "utilities": {
+        "maxToasts": 4,
+        "quickToggles": [
+            {
+                "enabled": false,
+                "id": "wifi"
+            },
+            {
+                "enabled": false,
+                "id": "bluetooth"
+            },
+            {
+                "enabled": true,
+                "id": "mic"
+            },
+            {
+                "enabled": true,
+                "id": "settings"
+            },
+            {
+                "enabled": true,
+                "id": "gameMode"
+            },
+            {
+                "enabled": true,
+                "id": "dnd"
+            },
+            {
+                "enabled": true,
+                "id": "vpn"
+            },
+            {
+                "enabled": true,
+                "id": "pauseWallpaper"
+            }
+        ],
+        "toasts": {
+            "audioInputChanged": true,
+            "audioOutputChanged": true,
+            "capsLockChanged": true,
+            "chargingChanged": false,
+            "configLoaded": true,
+            "dndChanged": true,
+            "fullscreen": "off",
+            "gameModeChanged": true,
+            "kbLayoutChanged": false,
+            "nowPlaying": false,
+            "numLockChanged": false,
+            "transparency": true,
+            "vpnChanged": true
+        },
+        "vpn": {
+            "enabled": false,
+            "provider": [
+                {
+                    "connectCmd": [
+                        "expressvpnctl",
+                        "connect",
+                        "smart"
+                    ],
+                    "disconnectCmd": [
+                        "expressvpnctl",
+                        "disconnect"
+                    ],
+                    "displayName": "ExpressVPN",
+                    "id": "vpn-ms2xd84j-5tw67",
+                    "interface": "",
+                    "name": "expressvpn"
+                }
+            ],
+            "selectedProvider": "vpn-ms2xd84j-5tw67"
+        }
+    }
+}

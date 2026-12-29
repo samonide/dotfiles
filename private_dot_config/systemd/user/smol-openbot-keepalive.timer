@@ -1,0 +1,11 @@
+[Unit]
+Description=Run smol openbot keepalive every 10 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+Persistent=true
+Unit=smol-openbot-keepalive.service
+
+[Install]
+WantedBy=timers.target

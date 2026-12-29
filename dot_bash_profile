@@ -1,0 +1,18 @@
+export PATH="/usr/bin:$PATH"
+#
+# ~/.bash_profile
+#
+
+[[ -f ~/.bashrc ]] && . ~/.bashrc
+. "$HOME/.cargo/env"
+. "/home/samonide/.local/share/bob/env/env.sh"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/samonide/.local/bin:$PATH"
+
+# Paradev CLI
+export PATH="/home/samonide/superset/bin:$PATH"
+
+# Keep the Pi-Bolt auto-update wrapper first on PATH (login shells).
+export PATH="/home/samonide/.pi/agent/bin:$PATH"

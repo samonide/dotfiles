@@ -1,0 +1,47 @@
+{
+    "apps": {
+        "shell": [
+            "fish"
+        ],
+        "terminal": [
+            "foot"
+        ],
+        "browser": [
+            "helium-browser"
+        ],
+        "editor": [
+            "/usr/bin/code"
+        ],
+        "fileExplorer": [
+            "thunar"
+        ],
+        "audioSettings": [
+            "pwvucontrol"
+        ]
+    },
+    "paths": {
+        "wallpapersDir": "/home/samonide/Pictures/Walls/"
+    },
+    "scheme": {
+        "smart": {
+            "mode": true,
+            "flavour": true
+        }
+    },
+    "theme": {
+        "targets": {
+            "terminal": true,
+            "hypr": true,
+            "discord": true,
+            "spicetify": true,
+            "fuzzel": true,
+            "btop": true,
+            "gtk": true,
+            "qt": true
+        },
+        "postHook": "~/.local/bin/posthook.sh"
+    },
+    "record": {
+        "extraArgs": []
+    }
+}

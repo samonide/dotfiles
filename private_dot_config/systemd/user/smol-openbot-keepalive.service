@@ -1,0 +1,7 @@
+[Unit]
+Description=Smol keepalive for openbot-alwayson (prevents idle auto-stop)
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/samonide/.local/bin/smol-openbot-keepalive.sh

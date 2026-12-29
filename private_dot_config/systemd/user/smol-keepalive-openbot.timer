@@ -1,0 +1,11 @@
+[Unit]
+Description=Reset smol idle clock for openbot-alwayson every 10 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=10min
+Persistent=true
+Unit=smol-keepalive-openbot.service
+
+[Install]
+WantedBy=timers.target

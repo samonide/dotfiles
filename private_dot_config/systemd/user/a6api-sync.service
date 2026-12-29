@@ -1,0 +1,6 @@
+[Unit]
+Description=Sync a6api model catalogue from /v1/models
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/node %h/.pi/agent/bin/a6api-sync.mjs

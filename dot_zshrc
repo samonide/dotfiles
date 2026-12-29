@@ -1,0 +1,11 @@
+export PATH="/usr/bin:$PATH"
+
+# TokenCost
+alias tokencost='bash /home/samonide/Downloads/tokencost/onbording.sh'
+
+# pi fast startup
+alias pi='PI_OFFLINE=1 pi'
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/samonide/.local/bin:$PATH"

@@ -1,0 +1,46 @@
+export PATH="/usr/bin:$PATH"
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+PS1='[\u@\h \W]\$ '
+. "$HOME/.cargo/env"
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
+
+# >>> oh-my-opencode-slim background subagents >>>
+export OPENCODE_EXPERIMENTAL_BACKGROUND_SUBAGENTS=true
+export OPENCODE_ENABLE_EXA=1
+# <<< oh-my-opencode-slim background subagents <<<
+# OPENROUTER_API_KEY="YOUR_OPENROUTER_API_KEY_HERE"  # redacted by chezmoi setup; load from a secret manager or ~/.bashrc.local
+# export OPENROUTER_API_KEY="YOUR_OPENROUTER_API_KEY_HERE"  # redacted by chezmoi setup; load from a secret manager or ~/.bashrc.local
+
+# Supabase CLI
+export PATH="/home/samonide/.supabase/bin:$PATH"
+
+export PNPM_HOME="$HOME/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+export PATH="$HOME/.commandcode/bin:$PATH"
+
+# pi token/cost savings
+export PI_CACHE_RETENTION=long
+export PI_SKIP_VERSION_CHECK=1
+
+# pi fast startup: skip catalog refresh + package update checks (run `pi update` manually when you want new models)
+alias pi='PI_OFFLINE=1 pi'
+
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/samonide/.local/bin:$PATH"
+
+# Pi
+export PATH="/home/samonide/.pi/agent/bin:$PATH"

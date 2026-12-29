@@ -1,0 +1,6 @@
+. "$HOME/.cargo/env"
+export PATH="$HOME/.commandcode/bin:$PATH"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/samonide/.local/bin:$PATH"

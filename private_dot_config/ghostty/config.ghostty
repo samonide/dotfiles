@@ -1,0 +1,47 @@
+# Ghostty — Caelestia-matched (parity with ~/.config/foot/foot.ini)
+# Colours regenerate on every Caelestia scheme switch via
+# ~/.local/bin/posthooks/ghostty.sh
+
+config-file = /home/samonide/.config/ghostty/themes/caelestia
+
+# Font / layout (matches foot.ini)
+font-family = JetBrainsMono Nerd Font
+font-size = 12
+font-feature = +calt, +zero
+adjust-cell-height = 10%
+window-padding-x = 20
+window-padding-y = 20
+window-padding-balance = true
+window-decoration = false
+window-theme = dark
+
+# Transparency + Hyprland blur (foot: alpha=0.78, blur=yes)
+background-opacity = 0.78
+background-blur = true
+background-opacity-cells = false
+
+# Cursor / selection
+cursor-style = bar
+cursor-style-blink = true
+cursor-opacity = 0.9
+selection-clear-on-copy = true
+copy-on-select = primary
+faint-opacity = 0.55
+unfocused-split-opacity = 0.55
+scrollbar = never
+
+# Shell — fish + starship (login shell is bash, override here)
+command = /usr/bin/fish
+
+# Misc
+mouse-hide-while-typing = true
+confirm-close-surface = false
+scrollback-limit-lines = 10000
+shell-integration = fish
+
+# Keys
+keybind = ctrl+shift+comma=reload_config
+keybind = ctrl+shift+t=new_tab
+keybind = ctrl+shift+right=new_split:right
+keybind = ctrl+shift+down=new_split:down
+keybind = ctrl+shift+w=close_surface

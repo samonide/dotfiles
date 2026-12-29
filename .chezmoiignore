@@ -1,0 +1,16 @@
+# Never manage repo metadata or backups
+**/.git
+**/.git/**
+**/*.bak
+**/*.bak-*
+**/*.bak.*
+**/daemons.overlay.bak-*
+**/.pi
+**/.pi/**
+
+# Machine-local / generated state
+.config/fish/fish_variables
+.config/hypr/scheme/current.lua
+.config/systemd/user/*.wants
+.config/systemd/user/*.wants/**
+.config/systemd/user/pipewire-session-manager.service
